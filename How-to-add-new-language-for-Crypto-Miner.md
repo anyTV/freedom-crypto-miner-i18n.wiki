@@ -54,4 +54,18 @@ Commit your work
 Push your change
 
 `git push`
+
+_Note: please input your github authentication info if you are requested_
 __
+
+### 5. Create pull request 
+
+Go to github repo [https://github.com/anyTV/freedom-crypto-miner-i18n](https://github.com/anyTV/freedom-crypto-miner-i18n)
+If you push your work successfully, we can see the button 'Compare & pull request', click it to create pull request
+![](https://content.screencast.com/users/VoTuanPhong/folders/Jing/media/6a5ead20-d637-4aba-8763-0b5d3a66878a/2018-04-09_1505.png) 
+
+Click on 'Create pull request'
+
+![](https://content.screencast.com/users/VoTuanPhong/folders/Jing/media/97c32142-8779-43ce-b8ad-cc3ebc1830e6/2018-04-09_1509.png)
+
+Everything is done. We will review your pull request and merge it into our Crypto Miner
